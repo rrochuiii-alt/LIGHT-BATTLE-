@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Prism Strike AR</title><link rel="stylesheet" href="style.css"></head><body>
+<video id="cam" autoplay muted playsinline></video><canvas id="gl"></canvas>
+<section id="menu">
+ <h1>PRISM STRIKE <b>AR</b></h1>
+ <div id="pick"><h2>Weapon</h2><div id="weapons" class="row"></div>
+  <h2>Mode</h2><div id="modes" class="row"></div>
+  <input id="name" maxlength="10" placeholder="Your name">
+  <div class="row"><input id="code" maxlength="5" placeholder="Room code"><button id="join">Join room</button></div>
+  <button id="play" class="go">Play</button></div>
+ <div id="lobby" hidden><h2 id="room"></h2><ul id="roster"></ul><button id="start" class="go">Start match</button><button id="leave">Leave</button></div>
+ <p id="msg"></p>
+</section>
+<section id="hud" hidden>
+ <div id="top"></div><div id="cross">+</div><div id="marks"></div>
+ <div id="hp"><i></i><span></span></div><div id="ammo"></div>
+ <div id="stick"><i></i></div>
+ <button id="fire">Fire</button><button id="aim">Aim</button><button id="reload">Reload</button><button id="quit">✕</button>
+</section>
+<div id="rotate">Turn your phone sideways</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="game.js"></script></body></html>
